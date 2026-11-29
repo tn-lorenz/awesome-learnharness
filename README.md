@@ -24,6 +24,7 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [learnharness-wikipedia](https://github.com/GGabrielDev/learnharness-wikipedia) | [GaboGGamer](https://github.com/GGabrielDev/) | "Small plugin to use wikipedia's free API as a "resource" when using the attach function." | [original msg](https://discord.com/channels/1564700211660722243/1570488896519933952/1574444103557582938) |
 | [learnharness-math-integration](https://github.com/GGabrielDev/learnharness-math-integration) | [GaboGGamer](https://github.com/GGabrielDev/) | "Slightly more involved plugin to integrate both a LaTeX-friendly input support and a dedicated math question-type" | [original msg](https://discord.com/channels/1564700211660722243/1575255914355621908/1575255914355621908) |
 | [learnharness-auto-theme](https://github.com/AnDr-WaY/learnharness-auto-theme) | [AnDr-WaY](https://github.com/AnDr-WaY) | "Follows the system light/dark appearance: applies your chosen theme automatically when macOS/Windows/Linux switches — live, no reload, running lessons untouched. Tested on macOS" | n.a. |
+| [chess-learnharness](https://github.com/Doshhhh/chess-learnharness) | [Doshhhh](https://github.com/Doshhhh) | chess boards in lessons (positions, arrows, move-by-move lines, tasks you solve on the board) and a Chess page to play Stockfish at 400–2800 with move badges, coach comments and a game review | n.a. |
 
 # Themes
 
