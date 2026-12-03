@@ -28,6 +28,7 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [roadmap-learnharness](https://github.com/Doshhhh/roadmap-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | learning roadmaps drawn like roadmap.sh, built by an Architect agent from a real book or course; every node opens Teaching and Practice sessions that report progress back. Fork of Learning Paths | n.a. |
 | [statistics-learnharness](https://github.com/Doshhhh/statistics-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | learning statistics by topic: a GitHub-style calendar, focused time, answers and weak spots; topics come from your roadmaps and from AI suggestions you confirm | n.a. |
 | [paste-images-learnharness](https://github.com/Doshhhh/paste-images-learnharness) (beta) | [Doshhhh](https://github.com/Doshhhh) | paste screenshots (Ctrl+V) or drop images into any session field; they are sent to the model with your message | n.a. |
+| [mistracker](https://github.com/hrdkj/mistracker-plugin) | [hrdkj](https://github.com/hrdkj) | a mistake tracker that fills itself while you practice: the practice agent proposes an entry (concept, cause, why it happened, how to avoid it) when your answer shows a real gap; save, edit or dismiss it, then review entries by subject in a searchable library before an exam | n.a. |
 
 # Themes
 
