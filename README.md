@@ -33,6 +33,7 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [LogicCircuitQuestions-lh](https://github.com/JoaoLuz-pixel/LogicCircuitQuestions-lh) | [JoaoLuz-pixel](https://github.com/JoaoLuz-pixel) | "A plugin for learnharness that generates questions where you can create and test logic circuits on the go, just like the coding questions do for code" | [original message](https://discord.com/channels/1564700211660722243/1576541785012965476) |
 | [adaptive-learning-engine](https://github.com/leqrit/adaptive-learning-engine) | [leqrit](https://github.com/leqrit) | Prompt overrides that fix some spaced-repitiion issues. | [original message](https://discord.com/channels/1564700211660722243/1576856522703765545) |
 | [learnharness-plugin-manager](https://github.com/All-Light/learnharness-plugin-manager) | [All-Light](https://github.com/All-Light) | Browse, install and update plugins & themes from this list using from inside the webpage. Also handles some basic plugin conflicts. | [original message](https://discord.com/channels/1564700211660722243/1570488896519933952/1577594554696339488) |
+| [learnharness-usage-tracker](https://github.com/Sarik200809/learnharness-usage-tracker) | [Sarik200809](https://github.com/Sarik200809) | a Usage page for LearnHarness's own model usage: tokens, sessions and API-equivalent cost by day, provider, model and session. Read-only, makes no model calls, refreshes live after each turn | [screenshots](https://github.com/Sarik200809/learnharness-usage-tracker#screenshots) |
 
 # Themes
 
