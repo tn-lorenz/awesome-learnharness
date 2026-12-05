@@ -46,3 +46,5 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | --- | --- | --- |
 | GitHub dark | .fazuh  | [original message/src](https://discord.com/channels/1564700211660722243/1565004663445651628/1570270218230562837) |
 | aetheria | eclyon | [original message/src](https://discord.com/channels/1564700211660722243/1570488896519933952/1571158184389779597) |
+| [Ellen Joe](https://github.com/Sarik200809/learnharness-themes/blob/main/themes/ellen-joe.json) | [Sarik200809](https://github.com/Sarik200809) | [repo & screenshots](https://github.com/Sarik200809/learnharness-themes#ellen-joe) |
+| [Lavender](https://github.com/Sarik200809/learnharness-themes/blob/main/themes/lavender.json) | [Sarik200809](https://github.com/Sarik200809) | [repo & screenshots](https://github.com/Sarik200809/learnharness-themes#lavender) |
