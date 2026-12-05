@@ -34,6 +34,8 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [adaptive-learning-engine](https://github.com/leqrit/adaptive-learning-engine) | [leqrit](https://github.com/leqrit) | Prompt overrides that fix some spaced-repitiion issues. | [original message](https://discord.com/channels/1564700211660722243/1576856522703765545) |
 | [learnharness-plugin-manager](https://github.com/All-Light/learnharness-plugin-manager) | [All-Light](https://github.com/All-Light) | Browse, install and update plugins & themes from this list using from inside the webpage. Also handles some basic plugin conflicts. | [original message](https://discord.com/channels/1564700211660722243/1570488896519933952/1577594554696339488) |
 | [learnharness-usage-tracker](https://github.com/Sarik200809/learnharness-usage-tracker) | [Sarik200809](https://github.com/Sarik200809) | a Usage page for LearnHarness's own model usage: tokens, sessions and API-equivalent cost by day, provider, model and session. Read-only, makes no model calls, refreshes live after each turn | [screenshots](https://github.com/Sarik200809/learnharness-usage-tracker#screenshots) |
+| [learnharness-my-library](https://github.com/qiqt/learnharness-my-library) | [qiqt](https://github.com/qiqt) | Read PDFs, EPUBs, and FB2 books, save highlights and notes, or listen aloud. | [Screenshots](https://github.com/qiqt/learnharness-my-library#screenshots) |
+| [learnharness-video-lessons](https://github.com/qiqt/learnharness-video-lessons) | [qiqt](https://github.com/qiqt) | Watch YouTube and local videos, jump to transcript timestamps, and save clips and notes. | n.a. |
 
 # Themes
 
