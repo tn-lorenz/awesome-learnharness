@@ -36,6 +36,8 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
 | [learnharness-usage-tracker](https://github.com/Sarik200809/learnharness-usage-tracker) | [Sarik200809](https://github.com/Sarik200809) | a Usage page for LearnHarness's own model usage: tokens, sessions and API-equivalent cost by day, provider, model and session. Read-only, makes no model calls, refreshes live after each turn | [screenshots](https://github.com/Sarik200809/learnharness-usage-tracker#screenshots) |
 | [learnharness-my-library](https://github.com/qiqt/learnharness-my-library) | [qiqt](https://github.com/qiqt) | Read PDFs, EPUBs, and FB2 books, save highlights and notes, or listen aloud. | [Screenshots](https://github.com/qiqt/learnharness-my-library#screenshots) |
 | [learnharness-video-lessons](https://github.com/qiqt/learnharness-video-lessons) | [qiqt](https://github.com/qiqt) | Watch YouTube and local videos, jump to transcript timestamps, and save clips and notes. | n.a. |
+| [learnharness-anki-bridge](https://github.com/Singh-Mehtab/learnharness-anki-bridge) | [Singh-Mehtab](https://github.com/Singh-Mehtab) | "LearnHarness community plugin: draft Anki cards from your knowledge graph, review them, send through AnkiConnect" | [original msg](https://discord.com/channels/1564700211660722243/1573502198426632312) |
+| [flowpad](https://github.com/0Beato/flowpad) | [0Beato](https://github.com/0Beato) | "an infinite board inside each session, where you can drop cards and connect them with arrows while you study." | [original msg](https://discord.com/channels/1564700211660722243/1578775413633716296) |
 
 # Themes
 
