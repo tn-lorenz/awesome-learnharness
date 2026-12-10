@@ -22,6 +22,7 @@ The unofficial awesome-learnharness repository. Contains community-made plugins 
   - [UI/UX](#uiux)
   - [Media](#media)
   - [Miscellaneous](#miscellaneous)
+- [Themes list](#themes)
 
 ---
 
