@@ -2,8 +2,6 @@
 
 <div align="center">
 
-# awesome-learnharness
-
    <p align="center" width="66%">
      <img src="./assets/lh_banner_dark-awesome2.png" alt="learnharness banner, but awesome" width="640">
    </p>
