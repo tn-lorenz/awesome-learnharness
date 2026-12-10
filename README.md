@@ -5,7 +5,7 @@
 # awesome-learnharness
 
    <p align="center" width="66%">
-     <img src="./assets/lh_banner_dark-awesome2.png" alt="learnharness banner, but awesome" width="240">
+     <img src="./assets/lh_banner_dark-awesome2.png" alt="learnharness banner, but awesome" width="480">
    </p>
 
 The unofficial awesome-learnharness repository. Contains community-made plugins and themes for the [learnharness](https://github.com/amosblomqvist/learnharness) app.
