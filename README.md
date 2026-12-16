@@ -67,6 +67,7 @@ From now on, the plugin list will be split into categories. Tell your AI agent t
 | [learnharness-wikipedia](https://github.com/GGabrielDev/learnharness-wikipedia)      | [GaboGGamer](https://github.com/GGabrielDev/)   | "Small plugin to use wikipedia's free API as a "resource" when using the attach function."                         | [original msg](https://discord.com/channels/1564700211660722243/1570488896519933952/1574444103557582938) |
 | [learnharness-course-atlas](https://github.com/All-Light/learnharness-course-atlas)  | [All-Light](https://github.com/All-Light)       | official school syllabi in lessons: agents check learning outcomes against them. Swedish only courses (contributions welcome!)   | [screenshots](https://github.com/All-Light/learnharness-course-atlas#screenshots)                        |
 | [learnharness-bluelearn](https://github.com/All-Light/learnharness-bluelearn)        | [All-Light](https://github.com/All-Light)       | discover and study using Bluelearn's open course library in LearnHarness       | [screenshots](https://github.com/All-Light/learnharness-bluelearn#screenshots)                           |
+| [learnharness-searxng](https://github.com/technical-devop/learnharness-searxng) | [technical-devop](https://github.com/technical-devop) | SearXNG web search and a background research worker for self-hosted SearXNG instances, with its own settings page | n.a. |
 
 ## UI/UX
 
